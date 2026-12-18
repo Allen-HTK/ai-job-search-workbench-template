@@ -1,0 +1,41 @@
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Browser state and caches
+playwright/.auth/
+**/storageState.json
+**/cookies*.json
+.playwright/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Personal records and generated materials
+private/
+personal-data/
+resumes/
+applications/
+submissions/
+screenshots/
+downloads/
+output/
+*.xlsx
+*.docx
+*.pdf
+*.pptx
+*.eml
+*.msg
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
